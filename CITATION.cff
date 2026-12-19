@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use NGSForge, please cite the version you used and the relevant methods or datasets. Replace the placeholder author metadata before a public release."
+title: "NGSForge: NGS Algorithm and Systems Research Lab"
+type: software
+version: 0.0.1
+abstract: >-
+  A learning and research software project for next-generation sequencing,
+  computational genomics, algorithm engineering, scientific machine learning,
+  high-performance computing, and reproducible workflows.
+authors:
+  - name: "TODO: replace with the actual author or contributor list"

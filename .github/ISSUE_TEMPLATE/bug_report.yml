@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible defect in NGSForge.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach private human genomic data, credentials, or controlled-access files. Use synthetic or public test data."
+  - type: input
+    id: version
+    attributes:
+      label: NGSForge version or commit
+      placeholder: "0.0.1 / commit SHA"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, uv, Nextflow, tool/container versions, and execution profile.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Include safe synthetic inputs, configuration, and exact commands.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      render: text
+    validations:
+      required: false

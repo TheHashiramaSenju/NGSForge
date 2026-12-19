@@ -221,3 +221,99 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+ngsforge
+
+# >>> NGSFORGE MANAGED RULES >>>
+# Python environments, caches, and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+site/
+build/
+dist/
+*.egg-info/
+
+# uv and tool caches
+.uv-cache/
+
+# Jupyter transient files
+.ipynb_checkpoints/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Sequencing data and reference data: keep metadata/instructions, not bulk data
+/data/raw/**
+!/data/raw/.gitkeep
+/data/interim/**
+!/data/interim/.gitkeep
+/data/processed/**
+!/data/processed/.gitkeep
+/data/references/**
+!/data/references/.gitkeep
+
+# Generated outputs and large artifacts
+/results/**
+!/results/.gitkeep
+/artifacts/models/**
+!/artifacts/models/.gitkeep
+/artifacts/checkpoints/**
+!/artifacts/checkpoints/.gitkeep
+/artifacts/embeddings/**
+!/artifacts/embeddings/.gitkeep
+/work/
+.nextflow/
+.nextflow.log*
+pipeline_info/
+
+# Local experiment outputs; keep experiment definitions and metadata
+/experiments/**/outputs/
+/experiments/**/runs/
+
+# Common large sequencing / alignment / model files (do not blanket-ignore
+# small, synthetic fixtures under tests/fixtures or data/test)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fastq.bgz
+*.fq.bgz
+*.bam
+*.cram
+*.bai
+*.crai
+*.vcf.gz
+*.bcf
+*.pod5
+*.fast5
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# <<< NGSFORGE MANAGED RULES <<<

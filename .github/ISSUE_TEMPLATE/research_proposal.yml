@@ -1,0 +1,42 @@
+name: Research proposal
+description: Propose an algorithm, model, or computational genomics investigation.
+title: "[Research]: "
+labels: ["research", "needs-discussion"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Biological and computational background
+    validations:
+      required: true
+  - type: textarea
+    id: related_work
+    attributes:
+      label: Related work and citations
+      description: Include DOI, PMID, arXiv, software release, or authoritative URLs.
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and proposed method
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Dataset, baselines, metrics, and leakage controls
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Limitations, risks, and expected failure modes
+    validations:
+      required: false

@@ -1,0 +1,32 @@
+# Illustrative configuration only; fields are not yet wired to an executable workflow.
+schema_version = 1
+
+[project]
+name = "example-illumina-wgs"
+analysis = "whole_genome_sequencing"
+
+[input]
+samplesheet = "examples/samplesheets/illumina_paired_end.example.csv"
+sequencing_platform = "illumina"
+read_layout = "paired_end"
+
+[reference]
+name = "GRCh38"
+fasta = "/path/to/reference.fa"
+
+[modules]
+quality_control = true
+preprocessing = true
+alignment = true
+variant_calling = true
+assembly = false
+reporting = true
+
+[execution]
+profile = "local"
+max_cpus = 8
+max_memory = "16.GB"
+resume = true
+
+[output]
+directory = "results/example-illumina-wgs"
