@@ -8,4 +8,8 @@ abstract: >-
   computational genomics, algorithm engineering, scientific machine learning,
   high-performance computing, and reproducible workflows.
 authors:
-  - name: "TODO: replace with the actual author or contributor list"
+  - name: "Darshan Venkataramanan"
+    GithubID: "TheHashiramaSenju"
+    orcid: "https://orcid.org/0009-0002-1635-0120"
+    affiliation: "Chandrani Labs - Advanced Centre for Treatment Research and Education in Cancer, ACTREC, Tata Memorial Centre, Navi Mumbai, India"
+    email: "darsh.astro@gmail.com"
