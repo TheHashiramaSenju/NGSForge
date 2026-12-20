@@ -1,15 +1,27 @@
 cff-version: 1.2.0
-message: "If you use NGSForge, please cite the version you used and the relevant methods or datasets. Replace the placeholder author metadata before a public release."
 title: "NGSForge: NGS Algorithm and Systems Research Lab"
+message: "If you use NGSForge, please cite the version you used along with the relevant methods or datasets."
 type: software
-version: 0.0.1
+version: "0.0.1"
+date-released: "2026-12-19"
 abstract: >-
   A learning and research software project for next-generation sequencing,
   computational genomics, algorithm engineering, scientific machine learning,
   high-performance computing, and reproducible workflows.
 authors:
-  - name: "Darshan Venkataramanan"
-    GithubID: "TheHashiramaSenju"
+  - given-names: "Darshan"
+    family-names: "Venkataramanan"
+    alias: "TheHashiramaSenju"
     orcid: "https://orcid.org/0009-0002-1635-0120"
-    affiliation: "Chandrani Labs - Advanced Centre for Treatment Research and Education in Cancer, ACTREC, Tata Memorial Centre, Navi Mumbai, India"
+    affiliation: "Chandrani Lab, Advanced Centre for Treatment, Research and Education in Cancer (ACTREC), Tata Memorial Centre, Navi Mumbai, India"
     email: "darsh.astro@gmail.com"
+    website: "https://github.com/TheHashiramaSenju"
+keywords:
+  - next-generation-sequencing
+  - computational-genomics
+  - bioinformatics
+  - algorithm-engineering
+  - scientific-machine-learning
+  - high-performance-computing
+  - reproducible-workflows
+  - nextflow-pipeline
